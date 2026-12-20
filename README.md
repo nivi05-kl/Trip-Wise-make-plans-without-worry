@@ -148,5 +148,7 @@ Automatic function calling is switched **off** on purpose, so you can see and co
 - Place names in the itinerary come from Gemini's general knowledge. Check opening hours and entry rules before you go.
 - Assumptions: N days = N−1 nights, 2 travellers share a room, emergency reserve = 10%.
 - Visa, permit and health rules change. Use official sources for those.
+
+
 #sample output
-https://nivi05-kl.github.io/Trip-Wise-make-plans-without-worry/
+link:https://nivi05-kl.github.io/Trip-Wise-make-plans-without-worry/
